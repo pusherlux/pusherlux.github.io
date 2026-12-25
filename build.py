@@ -26,8 +26,14 @@ e = html.escape
 
 
 def nice_date(iso):
+    if len(iso) == 7:  # month only, e.g. "2026-03"
+        return date.fromisoformat(iso + "-01").strftime("%B %Y")
     d = date.fromisoformat(iso)
     return f"{d.day} {d.strftime('%B %Y')}"
+
+
+def on_date(iso):
+    return ("in " if len(iso) == 7 else "on ") + nice_date(iso)
 
 
 def load_records():
@@ -170,7 +176,7 @@ def record_page(r, asset_root, photo_root, pdf_href):
 <div class="kicker">Record № {rid}</div>
 <h1>{e(r["title"])}</h1>
 <p class="sub">{e(r["subtitle"])}</p>
-<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>{"Independently reviewed from photographs" if r.get("remote") else "Independently inspected"} by {SHOP} on {nice_date(r["inspected"])}.</span></div>
+<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>{"Independently reviewed from photographs" if r.get("remote") else "Independently inspected"} by {SHOP} {on_date(r["inspected"])}.</span></div>
 <dl class="specs">
 {specs}
 </dl>
@@ -186,7 +192,7 @@ def record_page(r, asset_root, photo_root, pdf_href):
 
 <section class="block">
 <h2>Condition</h2>
-<p class="grade">{e(grade)}. Described as seen on {nice_date(r["inspected"])}.</p>
+<p class="grade">{e(grade)}. Described as seen {on_date(r["inspected"])}.</p>
 <ul class="condition">
 {condition}
 </ul>
@@ -306,7 +312,7 @@ def print_page(r, asset_root, photo_root):
 <div><h2>Condition: {e(grade)}</h2><ul class="cond">{cond}</ul></div>
 <div class="grid">{grid}</div>
 <div class="foot">
-<p>An independent opinion by {SHOP}, based on {"the seller’s photographs" if r.get("remote") else "physical inspection"} of the item, its serial or date code, materials, stitching, hardware and construction. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was on {nice_date(r["inspected"])} and is not a guarantee issued by the brand. Issued {nice_date(r["issued"])}.</p>
+<p>An independent opinion by {SHOP}, based on {"the seller’s photographs" if r.get("remote") else "physical inspection"} of the item, its serial or date code, materials, stitching, hardware and construction. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was {on_date(r["inspected"])} and is not a guarantee issued by the brand. Issued {nice_date(r["issued"])}.</p>
 <div class="sig"><div class="line"></div>{SHOP}<br><span style="color:#595959">{EMAIL}</span></div>
 </div>
 </section>
