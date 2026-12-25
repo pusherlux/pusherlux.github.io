@@ -152,7 +152,7 @@ def record_page(r, asset_root, photo_root, pdf_href):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>{SHOP} · Authenticity record № {rid} · {e(r["title"])}</title>
-<meta name="description" content="Authenticity record № {rid}: {e(r["title"])}. {e(r["verdict"])}. Inspected by {SHOP}.">
+<meta name="description" content="Authenticity record № {rid}: {e(r["title"])}. {e(r["verdict"])}. {"Reviewed from photographs" if r.get("remote") else "Inspected"} by {SHOP}.">
 <link rel="icon" href="{asset_root}favicon.png">
 <style>{FONT_CSS.replace("{a}", asset_root)}{PAGE_CSS}</style>
 </head>
@@ -170,7 +170,7 @@ def record_page(r, asset_root, photo_root, pdf_href):
 <div class="kicker">Record № {rid}</div>
 <h1>{e(r["title"])}</h1>
 <p class="sub">{e(r["subtitle"])}</p>
-<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>Independently inspected by {SHOP} on {nice_date(r["inspected"])}.</span></div>
+<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>{"Independently reviewed from photographs" if r.get("remote") else "Independently inspected"} by {SHOP} on {nice_date(r["inspected"])}.</span></div>
 <dl class="specs">
 {specs}
 </dl>
@@ -210,7 +210,7 @@ def record_page(r, asset_root, photo_root, pdf_href):
 </div>
 <div>
 <h2>About this assessment</h2>
-<p class="about">An independent opinion by {SHOP}, based on physical inspection of the item, its serial or date code, materials, stitching, hardware and construction, compared with documented authentic examples. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was on the inspection date and is not a guarantee issued by the brand.</p>
+<p class="about">An independent opinion by {SHOP}, based on {"the seller’s photographs" if r.get("remote") else "physical inspection"} of the item, its serial or date code, materials, stitching, hardware and construction, compared with documented authentic examples. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was on the inspection date and is not a guarantee issued by the brand.</p>
 </div>
 </section>
 
@@ -291,7 +291,7 @@ def print_page(r, asset_root, photo_root):
 <section class="page">
 {head}
 <div><h1>{e(r["title"])}</h1><p class="sub">{e(r["subtitle"])}</p></div>
-<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>Inspected by {SHOP}, {nice_date(r["inspected"])}</span></div>
+<div class="verdict"><strong>{e(r["verdict"])}.</strong><span>{"Reviewed from photographs" if r.get("remote") else "Inspected"} by {SHOP}, {nice_date(r["inspected"])}</span></div>
 <div class="main">
 <div class="col">
 <div><h2>Item details</h2><dl>{specs}</dl></div>
@@ -306,7 +306,7 @@ def print_page(r, asset_root, photo_root):
 <div><h2>Condition: {e(grade)}</h2><ul class="cond">{cond}</ul></div>
 <div class="grid">{grid}</div>
 <div class="foot">
-<p>An independent opinion by {SHOP}, based on physical inspection of the item, its serial or date code, materials, stitching, hardware and construction. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was on {nice_date(r["inspected"])} and is not a guarantee issued by the brand. Issued {nice_date(r["issued"])}.</p>
+<p>An independent opinion by {SHOP}, based on {"the seller’s photographs" if r.get("remote") else "physical inspection"} of the item, its serial or date code, materials, stitching, hardware and construction. {SHOP} is not affiliated with or endorsed by {e(r["brand"])}. This record describes the item as it was on {nice_date(r["inspected"])} and is not a guarantee issued by the brand. Issued {nice_date(r["issued"])}.</p>
 <div class="sig"><div class="line"></div>{SHOP}<br><span style="color:#595959">{EMAIL}</span></div>
 </div>
 </section>
