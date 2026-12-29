@@ -16,6 +16,8 @@ from datetime import date
 import qrcode
 import qrcode.image.svg
 
+import compare
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://pusherlux.github.io"
 SHOP = "PusherLux"
@@ -378,6 +380,8 @@ def build(preview=False):
     write(os.path.join(dist, "index.html"), landing_page("/assets/"))
     write(os.path.join(dist, "404.html"), not_found_page("/assets/"))
     write(os.path.join(dist, ".nojekyll"), "")
+    write(os.path.join(dist, "compare", "index.html"),
+          compare.page("/assets/", SITE, SHOP, EMAIL, FONT_CSS.replace("{a}", "/assets/") + PAGE_CSS, logo_svg()))
     for r in recs:
         rid = r["id"]
         out = os.path.join(dist, rid)

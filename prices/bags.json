@@ -1,0 +1,664 @@
+{
+ "updated": "2026-12-29",
+ "rates": {
+  "date": "2026-12-28",
+  "dkk_per_100": {
+   "DKK": 100,
+   "SEK": 66.54,
+   "JPY": 4.3062
+  },
+  "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+ },
+ "shops": [
+  {
+   "id": "magasin",
+   "name": "Magasin",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": 0,
+   "delivery_note": "Free delivery"
+  },
+  {
+   "id": "phantique",
+   "name": "Phantique",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": 0,
+   "delivery_note": "Free delivery"
+  },
+  {
+   "id": "collectorscage",
+   "name": "Collector's Cage",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": 0,
+   "delivery_note": "Free delivery"
+  },
+  {
+   "id": "archive38",
+   "name": "Archive38",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": null,
+   "delivery_note": "Delivery cost not stated"
+  },
+  {
+   "id": "copenhagencollectors",
+   "name": "Copenhagen Collectors",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": null,
+   "delivery_note": "Delivery cost not stated"
+  },
+  {
+   "id": "vintagegallery",
+   "name": "The Vintage Gallery",
+   "country": "Sweden",
+   "currency": "SEK",
+   "delivery": 149,
+   "delivery_note": "Includes 149 SEK delivery"
+  },
+  {
+   "id": "trefac",
+   "name": "Trefac",
+   "country": "Japan",
+   "currency": "JPY",
+   "estimate": true
+  },
+  {
+   "id": "pusherlux",
+   "name": "PusherLux",
+   "country": "Denmark",
+   "currency": "DKK",
+   "delivery": null,
+   "delivery_note": "Delivery cost not stated",
+   "own": true
+  }
+ ],
+ "japan": {
+  "domestic_delivery_jpy": 650,
+  "buying_service_jpy": 1000,
+  "shipping_jpy": {
+   "small": 5550,
+   "large": 7750
+  },
+  "export_clearance_jpy": 2800,
+  "export_clearance_over_jpy": 200000,
+  "duty": {
+   "canvas": 0.097,
+   "leather": 0.03
+  },
+  "vat": 0.25,
+  "import_fee_dkk": 225,
+  "sources": [
+   {
+    "label": "Japan Post EMS prices",
+    "url": "https://www.post.japanpost.jp/send/oversea/charge/list-ems/zone3_en.html"
+   },
+   {
+    "label": "PostNord import fee",
+    "url": "https://www.postnord.dk/siteassets/pdf/priser/2026/dk-prisark-importgebyr-1.-juli-v2.pdf"
+   },
+   {
+    "label": "Buying service fees",
+    "url": "https://furima-hunter.com/en/blog/buyee-fees-and-plans-2026/"
+   }
+  ]
+ },
+ "models": [
+  {
+   "id": "noe",
+   "brand": "Louis Vuitton",
+   "name": "Noé",
+   "variant": "Large size (GM), brown Monogram canvas",
+   "drawing": "bucket",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 5620,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-noe-390-507",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "phantique",
+     "price": 5295,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-noe-ls5805",
+     "seen": "2026-12-29",
+     "note": "Made in 1994"
+    },
+    {
+     "shop": "copenhagencollectors",
+     "price": 7800,
+     "condition": "Good",
+     "url": "https://copenhagencollectors.com/products/louis-vuitton-noe-gm-1",
+     "seen": "2026-12-29",
+     "note": "Marks and patina on the leather edge and base"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 7439,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-noe-gm-8",
+     "seen": "2026-12-29",
+     "note": "Made in 1997. Stains on the leather and inside"
+    },
+    {
+     "shop": "magasin",
+     "price": 3913,
+     "condition": "Good but used, rank B",
+     "url": "https://www.magasin.dk/louis-vuitton-noe/BTRA42.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 75900,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/3085001819469619/c3992292/",
+     "seen": "2026-12-29",
+     "note": "Scuffs, dirt and damage in places. Measured 31 × 24 cm, smaller than the usual 34 × 26"
+    }
+   ],
+   "gaps": {
+    "archive38": "Only found in Epi leather, which is a different bag"
+   }
+  },
+  {
+   "id": "petit-noe-epi",
+   "brand": "Louis Vuitton",
+   "name": "Petit Noé",
+   "variant": "Epi leather, any colour",
+   "drawing": "bucket",
+   "material": "leather",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 4900,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-petit-noe-38309",
+     "seen": "2026-12-29",
+     "note": "Brown. Wear on corners and handle"
+    },
+    {
+     "shop": "phantique",
+     "price": 4295,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-petit-noe-gul-epi-laeder-gzl1mfq1",
+     "seen": "2026-12-29",
+     "note": "Yellow. Green marks on strap and cord"
+    },
+    {
+     "shop": "archive38",
+     "price": 5499,
+     "condition": "Good",
+     "url": "https://archive38.com/products/g27523",
+     "seen": "2026-12-29",
+     "note": "Blue"
+    },
+    {
+     "shop": "magasin",
+     "price": 5576,
+     "condition": "Good but used, B+",
+     "url": "https://www.magasin.dk/louis-vuitton-petit-noe/BTDF67.html",
+     "seen": "2026-12-29",
+     "note": "Red"
+    },
+    {
+     "shop": "trefac",
+     "price": 50600,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1023010115952027/c3696708/",
+     "seen": "2026-12-29",
+     "note": "Red"
+    }
+   ],
+   "gaps": {
+    "copenhagencollectors": "No matching bag found",
+    "vintagegallery": "No matching bag found"
+   }
+  },
+  {
+   "id": "speedy-30",
+   "brand": "Louis Vuitton",
+   "name": "Speedy 30",
+   "variant": "Brown Monogram canvas",
+   "drawing": "speedy",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 5220,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-speedy-30-43306",
+     "seen": "2026-12-29",
+     "note": "Watermarks, dry leather, marks inside"
+    },
+    {
+     "shop": "archive38",
+     "price": 4999,
+     "condition": "Very good",
+     "url": "https://archive38.com/products/g26820",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 6899,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-speedy-56",
+     "seen": "2026-12-29",
+     "note": "Made in 1994. Stain on the handle, zip pull leather missing"
+    },
+    {
+     "shop": "magasin",
+     "price": 5463,
+     "condition": "Good but used, rank B",
+     "url": "https://www.magasin.dk/louis-vuitton-speedy/BTQZ57.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 66000,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/3008010706278051/c4220641/",
+     "seen": "2026-12-29"
+    }
+   ],
+   "gaps": {
+    "phantique": "No matching bag found",
+    "copenhagencollectors": "No matching bag found"
+   }
+  },
+  {
+   "id": "speedy-35",
+   "brand": "Louis Vuitton",
+   "name": "Speedy 35",
+   "variant": "Brown Monogram canvas",
+   "drawing": "speedy",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 5220,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-speedy-35-41956",
+     "seen": "2026-12-29",
+     "note": "Dry leather, zip pull leather has fallen off"
+    },
+    {
+     "shop": "phantique",
+     "price": 4895,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-speedy-35-brun-monogram-canvas-og-vachetta-laeder",
+     "seen": "2026-12-29",
+     "note": "Wear marks on the handles"
+    },
+    {
+     "shop": "archive38",
+     "price": 5499,
+     "condition": "Very good",
+     "url": "https://archive38.com/products/g27298",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "magasin",
+     "price": 5936,
+     "condition": "Good but used, rank AB",
+     "url": "https://www.magasin.dk/louis-vuitton-speedy/BTRA04.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 52800,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/3081001417421452/c4252156/",
+     "seen": "2026-12-29",
+     "note": "Key missing, worn handles and corners, zip damage"
+    }
+   ],
+   "gaps": {
+    "copenhagencollectors": "No matching bag found",
+    "vintagegallery": "No matching bag found"
+   }
+  },
+  {
+   "id": "keepall-50",
+   "brand": "Louis Vuitton",
+   "name": "Keepall 50",
+   "variant": "Brown Monogram canvas",
+   "drawing": "keepall",
+   "material": "canvas",
+   "parcel": "large",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 6520,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-keepall-50-38563",
+     "seen": "2026-12-29",
+     "note": "Watermarks, dry leather, worn corners and handles"
+    },
+    {
+     "shop": "phantique",
+     "price": 4895,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-keepall-50-brun-monogram-canvas-dn54ljynfetfzm47",
+     "seen": "2026-12-29",
+     "note": "Made in 1986. Watermarks on the handles"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 5759,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-keepall-129",
+     "seen": "2026-12-29",
+     "note": "Made in 2001. Stained leather"
+    },
+    {
+     "shop": "magasin",
+     "price": 4188,
+     "condition": "Good but used, rank AB",
+     "url": "https://www.magasin.dk/louis-vuitton-keepall/BTQU18.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 62700,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1100002400750710/c4027561/",
+     "seen": "2026-12-29",
+     "note": "Padlock missing, tarnished metal"
+    }
+   ],
+   "gaps": {
+    "archive38": "Only found in Epi leather, which is a different bag",
+    "copenhagencollectors": "No matching bag found"
+   }
+  },
+  {
+   "id": "alma-pm",
+   "brand": "Louis Vuitton",
+   "name": "Alma PM",
+   "variant": "Brown Monogram canvas",
+   "drawing": "alma",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 5220,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-alma-pm-43371",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "phantique",
+     "price": 4495,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-alma-pm-brun-monogram-canvas-og-vachetta-laeder-gzl1mmwf",
+     "seen": "2026-12-29",
+     "note": "Wear marks on the base"
+    },
+    {
+     "shop": "archive38",
+     "price": 4999,
+     "condition": "Very good",
+     "url": "https://archive38.com/products/g29082",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "copenhagencollectors",
+     "price": 4800,
+     "condition": "Good",
+     "url": "https://copenhagencollectors.com/products/louis-vuitton-alma-kopi-1",
+     "seen": "2026-12-29",
+     "note": "Patina and wear on the leather"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 5579,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-alma-pm-14",
+     "seen": "2026-12-29",
+     "note": "Made in 1998. Small stains on the leather"
+    },
+    {
+     "shop": "magasin",
+     "price": 2968,
+     "condition": "Good but used, rank AB",
+     "url": "https://www.magasin.dk/louis-vuitton-alma/BTQT80.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 35200,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1101000635649278/c4074835/",
+     "seen": "2026-12-29",
+     "note": "Out of shape, stains, darkened handles, rust on metal"
+    }
+   ],
+   "gaps": {}
+  },
+  {
+   "id": "pochette-accessoires",
+   "brand": "Louis Vuitton",
+   "name": "Pochette Accessoires",
+   "variant": "Brown Monogram canvas",
+   "drawing": "pochette",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 4720,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-accessories-pochette-43237",
+     "seen": "2026-12-29",
+     "note": "Strap is dry with small tears"
+    },
+    {
+     "shop": "phantique",
+     "price": 4795,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-pochette-accessoires-brun-monogram-canvas-rai4zlea74o4j8qn",
+     "seen": "2026-12-29",
+     "note": "Made in 2011. Colour refreshed on the back"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 5199,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-pochette-accessories-37",
+     "seen": "2026-12-29",
+     "note": "Made in 2001. Scuffed strap, stain on the tab"
+    },
+    {
+     "shop": "magasin",
+     "price": 4111,
+     "condition": "Good but used, rank B",
+     "url": "https://www.magasin.dk/louis-vuitton-pochette-accessoires/BTQW37.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 44000,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1071004315956209/c3916259/",
+     "seen": "2026-12-29",
+     "note": "Rust, cracks and scuffs"
+    }
+   ],
+   "gaps": {
+    "archive38": "Similar bags found, but the page does not confirm Monogram canvas",
+    "copenhagencollectors": "No matching bag found"
+   }
+  },
+  {
+   "id": "papillon-26",
+   "brand": "Louis Vuitton",
+   "name": "Papillon 26",
+   "variant": "Brown Monogram canvas",
+   "drawing": "papillon",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 5720,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/louis-vuitton-papillon-26-38195",
+     "seen": "2026-12-29",
+     "note": "Wear on corners and handles"
+    },
+    {
+     "shop": "phantique",
+     "price": 4695,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/louis-vuitton-papillon-26-brun-monogram-canvas",
+     "seen": "2026-12-29",
+     "note": "Wear marks on the handles"
+    },
+    {
+     "shop": "archive38",
+     "price": 4999,
+     "condition": "Very good",
+     "url": "https://archive38.com/products/g29026",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "vintagegallery",
+     "price": 5579,
+     "condition": "Vintage, signs of wear",
+     "url": "https://thevintagegallery.se/products/louis-vuitton-papillon-26",
+     "seen": "2026-12-29",
+     "note": "Stain inside, dark patina"
+    },
+    {
+     "shop": "magasin",
+     "price": 6493,
+     "condition": "Good but used, B+",
+     "url": "https://www.magasin.dk/louis-vuitton-papillon/BSVF84.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 49500,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/3106000610748139/c4061889/",
+     "seen": "2026-12-29",
+     "note": "Older version, measured 27 cm"
+    }
+   ],
+   "gaps": {
+    "copenhagencollectors": "No matching bag found"
+   }
+  },
+  {
+   "id": "pochette-metis",
+   "brand": "Louis Vuitton",
+   "name": "Pochette Métis",
+   "variant": "Brown Monogram canvas",
+   "drawing": "metis",
+   "material": "canvas",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "phantique",
+     "price": 11295,
+     "condition": "Very good",
+     "url": "https://phantique.dk/products/louis-vuitton-pochette-metis-brun-monogram-canvas-gzl1n2iu",
+     "seen": "2026-12-29",
+     "note": "Wear marks on the edges"
+    },
+    {
+     "shop": "copenhagencollectors",
+     "price": 11500,
+     "condition": "Good, light wear",
+     "url": "https://copenhagencollectors.com/products/louis-vuitton-pochette-metis-2",
+     "seen": "2026-12-29",
+     "note": "Small marks and discolouration on canvas and leather"
+    },
+    {
+     "shop": "magasin",
+     "price": 12576,
+     "condition": "Good but used, rank B",
+     "url": "https://www.magasin.dk/louis-vuitton-pochette-metis/BTQX09.html",
+     "seen": "2026-12-29"
+    },
+    {
+     "shop": "trefac",
+     "price": 126500,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1027010559303031/c4521994/",
+     "seen": "2026-12-29"
+    }
+   ],
+   "gaps": {
+    "archive38": "Only found in Reverse Monogram, which is a different bag",
+    "collectorscage": "No matching bag found",
+    "vintagegallery": "No matching bag found"
+   }
+  },
+  {
+   "id": "chanel-classic-flap",
+   "brand": "Chanel",
+   "name": "Classic Flap Medium",
+   "variant": "25 cm double flap, leather, any colour",
+   "drawing": "flap",
+   "material": "leather",
+   "parcel": "small",
+   "offers": [
+    {
+     "shop": "collectorscage",
+     "price": 45320,
+     "condition": "Good",
+     "url": "https://collectorscage.dk/products/chanel-medium-classic-flap-41856",
+     "seen": "2026-12-29",
+     "note": "Black. Leather has started to peel in places"
+    },
+    {
+     "shop": "phantique",
+     "price": 23495,
+     "condition": "Good",
+     "url": "https://phantique.dk/products/chanel-matelasse-25-double-flap-beige-lammeskind",
+     "seen": "2026-12-29",
+     "note": "Beige lambskin. Wear on the corners"
+    },
+    {
+     "shop": "archive38",
+     "price": 24999,
+     "condition": "Good",
+     "url": "https://archive38.com/products/g25800",
+     "seen": "2026-12-29",
+     "note": "Coral"
+    },
+    {
+     "shop": "copenhagencollectors",
+     "price": 25000,
+     "condition": "Good",
+     "url": "https://copenhagencollectors.com/products/chanel-classic-flap-medium-3",
+     "seen": "2026-12-29",
+     "note": "Black lambskin. A few marks"
+    },
+    {
+     "shop": "trefac",
+     "price": 682000,
+     "condition": "3 of 6 stars, some marks and stains",
+     "url": "https://www.trefac.jp/store/1094001105030360/c4472152/",
+     "seen": "2026-12-29",
+     "note": "Black lambskin, 1991 to 1994"
+    }
+   ],
+   "gaps": {
+    "magasin": "Flap bags found, but none confirmed as this model and size",
+    "vintagegallery": "No matching bag found"
+   }
+  }
+ ]
+}
